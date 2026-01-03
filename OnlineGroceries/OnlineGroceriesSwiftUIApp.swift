@@ -8,10 +8,13 @@
 import SwiftUI
 
 @main
-struct OnlineGroceriesApp: App {
+struct OnlineGroceriesSwiftUIApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            NavigationView{
+                WelcomeView()
+            }
+           
         }
     }
 }

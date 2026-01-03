@@ -7,13 +7,22 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		C955EEAF2EE5823F00E9C4E5 /* OnlineGroceriesApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = C955EEAE2EE5823F00E9C4E5 /* OnlineGroceriesApp.swift */; };
-		C955EEB12EE5823F00E9C4E5 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C955EEB02EE5823F00E9C4E5 /* ContentView.swift */; };
+		C955EEAF2EE5823F00E9C4E5 /* OnlineGroceriesSwiftUIApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = C955EEAE2EE5823F00E9C4E5 /* OnlineGroceriesSwiftUIApp.swift */; };
 		C955EEB32EE5824100E9C4E5 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C955EEB22EE5824100E9C4E5 /* Assets.xcassets */; };
 		C955EEB62EE5824100E9C4E5 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C955EEB52EE5824100E9C4E5 /* Preview Assets.xcassets */; };
 		C955EEC02EE5824200E9C4E5 /* OnlineGroceriesTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C955EEBF2EE5824200E9C4E5 /* OnlineGroceriesTests.swift */; };
 		C955EECA2EE5824200E9C4E5 /* OnlineGroceriesUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C955EEC92EE5824200E9C4E5 /* OnlineGroceriesUITests.swift */; };
 		C955EECC2EE5824200E9C4E5 /* OnlineGroceriesUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C955EECB2EE5824200E9C4E5 /* OnlineGroceriesUITestsLaunchTests.swift */; };
+		C98AB6312F07CD6D00FE57B5 /* CountryPicker in Frameworks */ = {isa = PBXBuildFile; productRef = C98AB6302F07CD6D00FE57B5 /* CountryPicker */; };
+		C98AB6332F07CDB000FE57B5 /* CountryPickerUI.swift in Sources */ = {isa = PBXBuildFile; fileRef = C98AB6322F07CDB000FE57B5 /* CountryPickerUI.swift */; };
+		C9AA926E2EF3234E00B8A4FB /* UIExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9AA926D2EF3234E00B8A4FB /* UIExtension.swift */; };
+		C9C37D282F0624330026F1EF /* RoundButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9C37D272F0624330026F1EF /* RoundButton.swift */; };
+		C9D1FFC52F06701A0098A96C /* SignInVIew.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9D1FFC42F06701A0098A96C /* SignInVIew.swift */; };
+		C9F103872EE9DCEB0086CE2A /* Gilroy-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C9F103842EE9DCEB0086CE2A /* Gilroy-SemiBold.ttf */; };
+		C9F103882EE9DCEB0086CE2A /* Gilroy-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C9F103852EE9DCEB0086CE2A /* Gilroy-Bold.ttf */; };
+		C9F103892EE9DCEB0086CE2A /* Gilroy-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C9F103862EE9DCEB0086CE2A /* Gilroy-Regular.ttf */; };
+		C9F103912EE9E9B00086CE2A /* WelcomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9F103902EE9E9B00086CE2A /* WelcomeView.swift */; };
+		C9F103932EE9EAB20086CE2A /* Launch Screen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C9F103922EE9EAB20086CE2A /* Launch Screen.storyboard */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -35,8 +44,7 @@
 
 /* Begin PBXFileReference section */
 		C955EEAB2EE5823F00E9C4E5 /* OnlineGroceries.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = OnlineGroceries.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		C955EEAE2EE5823F00E9C4E5 /* OnlineGroceriesApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnlineGroceriesApp.swift; sourceTree = "<group>"; };
-		C955EEB02EE5823F00E9C4E5 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		C955EEAE2EE5823F00E9C4E5 /* OnlineGroceriesSwiftUIApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnlineGroceriesSwiftUIApp.swift; sourceTree = "<group>"; };
 		C955EEB22EE5824100E9C4E5 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		C955EEB52EE5824100E9C4E5 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
 		C955EEBB2EE5824200E9C4E5 /* OnlineGroceriesTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = OnlineGroceriesTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -44,6 +52,16 @@
 		C955EEC52EE5824200E9C4E5 /* OnlineGroceriesUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = OnlineGroceriesUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		C955EEC92EE5824200E9C4E5 /* OnlineGroceriesUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnlineGroceriesUITests.swift; sourceTree = "<group>"; };
 		C955EECB2EE5824200E9C4E5 /* OnlineGroceriesUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnlineGroceriesUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		C98AB6322F07CDB000FE57B5 /* CountryPickerUI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CountryPickerUI.swift; sourceTree = "<group>"; };
+		C9AA926D2EF3234E00B8A4FB /* UIExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UIExtension.swift; sourceTree = "<group>"; };
+		C9C37D272F0624330026F1EF /* RoundButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoundButton.swift; sourceTree = "<group>"; };
+		C9D1FFC42F06701A0098A96C /* SignInVIew.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignInVIew.swift; sourceTree = "<group>"; };
+		C9F103842EE9DCEB0086CE2A /* Gilroy-SemiBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Gilroy-SemiBold.ttf"; sourceTree = "<group>"; };
+		C9F103852EE9DCEB0086CE2A /* Gilroy-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Gilroy-Bold.ttf"; sourceTree = "<group>"; };
+		C9F103862EE9DCEB0086CE2A /* Gilroy-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Gilroy-Regular.ttf"; sourceTree = "<group>"; };
+		C9F1038A2EE9DDA20086CE2A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		C9F103902EE9E9B00086CE2A /* WelcomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WelcomeView.swift; sourceTree = "<group>"; };
+		C9F103922EE9EAB20086CE2A /* Launch Screen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = "Launch Screen.storyboard"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -51,6 +69,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				C98AB6312F07CD6D00FE57B5 /* CountryPicker in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -94,10 +113,16 @@
 		C955EEAD2EE5823F00E9C4E5 /* OnlineGroceries */ = {
 			isa = PBXGroup;
 			children = (
-				C955EEAE2EE5823F00E9C4E5 /* OnlineGroceriesApp.swift */,
-				C955EEB02EE5823F00E9C4E5 /* ContentView.swift */,
+				C9F1038E2EE9E9170086CE2A /* UICommon */,
+				C9F1038D2EE9E8B40086CE2A /* ViewModel */,
+				C9F1038C2EE9E8730086CE2A /* Model */,
+				C9F1038B2EE9E85D0086CE2A /* View */,
+				C9F1038A2EE9DDA20086CE2A /* Info.plist */,
+				C955EED82EE58AF500E9C4E5 /* Font */,
+				C955EEAE2EE5823F00E9C4E5 /* OnlineGroceriesSwiftUIApp.swift */,
 				C955EEB22EE5824100E9C4E5 /* Assets.xcassets */,
 				C955EEB42EE5824100E9C4E5 /* Preview Content */,
+				C9F103922EE9EAB20086CE2A /* Launch Screen.storyboard */,
 			);
 			path = OnlineGroceries;
 			sourceTree = "<group>";
@@ -127,6 +152,57 @@
 			path = OnlineGroceriesUITests;
 			sourceTree = "<group>";
 		};
+		C955EED82EE58AF500E9C4E5 /* Font */ = {
+			isa = PBXGroup;
+			children = (
+				C9F103852EE9DCEB0086CE2A /* Gilroy-Bold.ttf */,
+				C9F103862EE9DCEB0086CE2A /* Gilroy-Regular.ttf */,
+				C9F103842EE9DCEB0086CE2A /* Gilroy-SemiBold.ttf */,
+			);
+			path = Font;
+			sourceTree = "<group>";
+		};
+		C9F1038B2EE9E85D0086CE2A /* View */ = {
+			isa = PBXGroup;
+			children = (
+				C9F1038F2EE9E9680086CE2A /* Login */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		C9F1038C2EE9E8730086CE2A /* Model */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		C9F1038D2EE9E8B40086CE2A /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = ViewModel;
+			sourceTree = "<group>";
+		};
+		C9F1038E2EE9E9170086CE2A /* UICommon */ = {
+			isa = PBXGroup;
+			children = (
+				C9AA926D2EF3234E00B8A4FB /* UIExtension.swift */,
+				C9C37D272F0624330026F1EF /* RoundButton.swift */,
+				C98AB6322F07CDB000FE57B5 /* CountryPickerUI.swift */,
+			);
+			path = UICommon;
+			sourceTree = "<group>";
+		};
+		C9F1038F2EE9E9680086CE2A /* Login */ = {
+			isa = PBXGroup;
+			children = (
+				C9F103902EE9E9B00086CE2A /* WelcomeView.swift */,
+				C9D1FFC42F06701A0098A96C /* SignInVIew.swift */,
+			);
+			path = Login;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -143,6 +219,9 @@
 			dependencies = (
 			);
 			name = OnlineGroceries;
+			packageProductDependencies = (
+				C98AB6302F07CD6D00FE57B5 /* CountryPicker */,
+			);
 			productName = OnlineGroceries;
 			productReference = C955EEAB2EE5823F00E9C4E5 /* OnlineGroceries.app */;
 			productType = "com.apple.product-type.application";
@@ -215,6 +294,9 @@
 				Base,
 			);
 			mainGroup = C955EEA22EE5823F00E9C4E5;
+			packageReferences = (
+				C98AB62F2F07CD6D00FE57B5 /* XCRemoteSwiftPackageReference "CountryPicker" */,
+			);
 			productRefGroup = C955EEAC2EE5823F00E9C4E5 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -231,8 +313,12 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				C9F103932EE9EAB20086CE2A /* Launch Screen.storyboard in Resources */,
+				C9F103892EE9DCEB0086CE2A /* Gilroy-Regular.ttf in Resources */,
 				C955EEB62EE5824100E9C4E5 /* Preview Assets.xcassets in Resources */,
+				C9F103872EE9DCEB0086CE2A /* Gilroy-SemiBold.ttf in Resources */,
 				C955EEB32EE5824100E9C4E5 /* Assets.xcassets in Resources */,
+				C9F103882EE9DCEB0086CE2A /* Gilroy-Bold.ttf in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -257,8 +343,12 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				C955EEB12EE5823F00E9C4E5 /* ContentView.swift in Sources */,
-				C955EEAF2EE5823F00E9C4E5 /* OnlineGroceriesApp.swift in Sources */,
+				C98AB6332F07CDB000FE57B5 /* CountryPickerUI.swift in Sources */,
+				C9C37D282F0624330026F1EF /* RoundButton.swift in Sources */,
+				C955EEAF2EE5823F00E9C4E5 /* OnlineGroceriesSwiftUIApp.swift in Sources */,
+				C9D1FFC52F06701A0098A96C /* SignInVIew.swift in Sources */,
+				C9AA926E2EF3234E00B8A4FB /* UIExtension.swift in Sources */,
+				C9F103912EE9E9B00086CE2A /* WelcomeView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -424,11 +514,16 @@
 				DEVELOPMENT_ASSET_PATHS = "\"OnlineGroceries/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = OnlineGroceries/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UILaunchStoryboardName = "Launch Screen.storyboard";
+				INFOPLIST_KEY_UIStatusBarHidden = YES;
+				INFOPLIST_KEY_UIStatusBarStyle = "";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -436,9 +531,13 @@
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.hoan.OnlineGroceries;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Debug;
 		};
@@ -452,11 +551,16 @@
 				DEVELOPMENT_ASSET_PATHS = "\"OnlineGroceries/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = OnlineGroceries/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UILaunchStoryboardName = "Launch Screen.storyboard";
+				INFOPLIST_KEY_UIStatusBarHidden = YES;
+				INFOPLIST_KEY_UIStatusBarStyle = "";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -464,9 +568,13 @@
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.hoan.OnlineGroceries;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Release;
 		};
@@ -582,6 +690,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		C98AB62F2F07CD6D00FE57B5 /* XCRemoteSwiftPackageReference "CountryPicker" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/mobven/CountryPicker.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.0.3;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		C98AB6302F07CD6D00FE57B5 /* CountryPicker */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C98AB62F2F07CD6D00FE57B5 /* XCRemoteSwiftPackageReference "CountryPicker" */;
+			productName = CountryPicker;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = C955EEA32EE5823F00E9C4E5 /* Project object */;
 }
